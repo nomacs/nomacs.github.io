@@ -14,8 +14,9 @@ toc = true
 top = false
 +++
 
-nomacs – Image Lounge is licensed under the GNU General Public License v3
-© Markus Diem, Stefan Fiel, and Florian Kleber, 2011 – 2020
+nomacs – Image Lounge is licensed under the GNU General Public License v3\
+© Markus Diem, Stefan Fiel, and Florian Kleber, 2011 – 2020\
+© The nomacs Developers, 2020-2026
 
 ## 64-bit Windows
 
